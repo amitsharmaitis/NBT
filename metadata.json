@@ -1,0 +1,6 @@
+{
+  "name": "Noida Electric Bus Tracker",
+  "description": "Live GPS Transit Companion for Noida & Greater Noida electric buses, powered by Sharma Bros.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
